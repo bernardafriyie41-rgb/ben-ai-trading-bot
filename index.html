@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><meta name="description" content="Ben AI Trading Bot demo trading dashboard">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+<title>Ben AI Trading Bot</title>
+</head>
+<body>
+<header><div class="brand"><div class="logo">B</div><div><h1>Ben AI Trading Bot</h1><p>Market signals · Paper trading</p></div></div><span class="pill">DEMO MODE</span></header>
+<main>
+<section class="balance card"><div><p class="muted">Virtual account balance</p><strong id="balance">$1,000.00</strong><small id="pnl">Demo account · no real funds</small></div><div class="coin">₿</div></section>
+<section class="section-head"><h2>Markets</h2><button id="refresh" class="secondary">↻ Refresh</button></section>
+<div class="markets">
+<article class="card market"><div class="market-title"><span class="coin small">₿</span><div><b>Bitcoin</b><small>BTC / USDT</small></div></div><strong id="btcPrice">Loading…</strong><span id="btcStatus" class="muted">Public market data</span><button class="trade" data-pair="BTC/USDT">Open demo trade</button></article>
+<article class="card market"><div class="market-title"><span class="coin small">$</span><div><b>Euro / US Dollar</b><small>EUR / USD</small></div></div><strong id="eurPrice">Loading…</strong><span id="eurStatus" class="muted">Daily reference rate</span><button class="trade" data-pair="EUR/USD">Open demo trade</button></article>
+</div>
+<section class="card signal"><div class="section-head"><h2>Signal centre</h2><span class="pill green">PAPER ONLY</span></div><p id="signalText">Refresh prices to view market data. Signals are educational examples, not financial advice.</p><button id="signalBtn" class="primary">Generate demo signal</button></section>
+<section class="card"><div class="section-head"><h2>Open positions</h2><span id="positionCount" class="muted">0 open</span></div><div id="positions" class="empty">No open demo positions yet.</div></section>
+<section class="card"><h2>Trade history</h2><div id="history" class="empty">Your simulated trades will appear here.</div></section>
+<section class="notice"><b>Important:</b> This app is a demo simulator. It does not connect to Binance or a forex broker and cannot place real orders. BTC price is public exchange data; EUR/USD is a daily reference rate, not a live broker quote. Strategy signals are simplified examples, not trained AI.</section>
+</main>
+<footer>Ben AI Trading Bot · Version 1.0 · Demo only</footer>
+<script src="app.js"></script>
+</body></html>
